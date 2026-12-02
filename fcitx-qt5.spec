@@ -5,7 +5,7 @@ Summary: Qt 5.x IM plugin for fcitx
 Name: fcitx-qt5
 Version:	1.2.7
 Release:	4
-URL: https://fcitx.googlecode.com/
+URL: https://github.com/fcitx/fcitx-qt5
 License: GPLv2
 Group: System/Internationalization
 Source0: http://download.fcitx-im.org/%{name}/%{name}-%{version}.tar.xz
